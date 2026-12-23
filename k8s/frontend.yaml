@@ -28,7 +28,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: ecommerce-frontend:v1
+          image: onkarpirkane/ecom-fe:v1
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 80

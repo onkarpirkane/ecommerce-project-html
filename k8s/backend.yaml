@@ -28,7 +28,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: ecommerce-backend:v1
+          image: onkarpirkane/ecom-be:v1
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 5000
